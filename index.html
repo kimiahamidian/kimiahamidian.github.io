@@ -1,0 +1,308 @@
+<title>Kimia Hamidian</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Kimia Hamidian – Kommunikationsdesign, Social Media, Webdesign, Objekt und Schmuck. Dortmund.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,800..900&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500&display=swap">
+<style>
+/* VOICE quiet, precise, a little strange: a gallery wall, not a CV
+   IDEA the home page is her work itself, a loose constellation of pieces pinned on white
+   PICTURE the pieces; hovering one writes its name huge behind it
+   COLOUR white, graphite, pale grey; colour comes only from the work
+   TYPE Instrument Serif for names, Inter Tight small for everything else */
+:root{--bg:#fff;--ink:#111;--mute:#9a9a9a;--line:#ececec;--soft:#f5f5f5;color-scheme:light;
+  --serif:"Instrument Serif","Times New Roman",Georgia,serif;--sans:"Inter Tight",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.px{padding-left:max(20px,env(safe-area-inset-left,0px),3vw);padding-right:max(20px,env(safe-area-inset-right,0px),3vw)}
+html:not([lang|="en"]) [lang="en"],html[lang|="en"] [lang="de"]{display:none!important}
+.s{font-size:12px;color:var(--mute);letter-spacing:.01em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.view{animation:in .7s cubic-bezier(.2,.7,.2,1)}
+@keyframes in{from{opacity:0}}
+
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20;background:var(--bg);display:flex;align-items:baseline;gap:24px;height:64px;padding-top:22px;font-size:13px;pointer-events:none}
+header>*{pointer-events:auto}
+.brand{font-weight:500;white-space:nowrap}
+header nav{margin-left:auto;display:flex;gap:22px;white-space:nowrap}
+header nav a,.lg button{color:var(--mute);transition:color .2s}
+header nav a:hover,header nav a.on,.lg button.on,.lg button:hover{color:var(--ink)}
+.lg{display:flex;gap:8px}.lg button{all:unset;cursor:pointer}
+
+/* home: her name as a window onto the work, then a contact sheet */
+.hero{height:100svh;min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:calc(26px + env(safe-area-inset-bottom,0px));position:relative}
+.hero .lead{position:absolute;top:96px;right:0;max-width:30ch;font:400 clamp(20px,1.9vw,28px)/1.15 var(--serif);text-align:right}
+.hero .lead i{color:var(--mute)}
+.nmw{position:relative;line-height:0;overflow:hidden}
+.nm{white-space:nowrap}
+.nm.a{display:inline-block}
+.nm{font:900 clamp(84px,19.5vw,340px)/.8 "Archivo",var(--sans);font-stretch:72%;font-variation-settings:"wdth" 72;letter-spacing:-.035em;text-transform:uppercase;margin:0;
+  background-size:cover;background-position:50% 50%;-webkit-background-clip:text;background-clip:text;color:transparent;transition:opacity 1.1s ease,background-position 1.2s cubic-bezier(.2,.7,.2,1)}
+.nm.b{position:absolute;inset:0;opacity:0}
+.nm.b.on{opacity:1}
+@supports not ((-webkit-background-clip:text) or (background-clip:text)){.nm{color:var(--ink);background:none}}
+.hrow{display:flex;gap:26px;align-items:baseline;flex-wrap:wrap;margin-top:28px;padding-top:16px;border-top:1px solid var(--ink);font-size:13px}
+.hrow a{color:var(--mute);transition:color .2s}.hrow a:hover,.hrow a.on{color:var(--ink)}
+.hrow a sup{font-size:9px;margin-left:2px}
+.hrow .r{margin-left:auto;display:flex;gap:8px;align-items:center;color:var(--mute)}
+.hrow .r i{width:6px;height:6px;border-radius:50%;background:#2fae5b;display:inline-block}
+.hrow .dn{color:var(--ink)}
+.idx{padding-top:90px}
+.cap{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.cap b{font:400 clamp(40px,5vw,76px)/.95 var(--serif);letter-spacing:-.02em;transition:opacity .2s}
+.cap b.on{font-style:italic}
+.cap span{font-size:12px;color:var(--mute);max-width:52ch;text-align:right}
+@media (max-width:760px){.hero .lead{position:static;text-align:left;margin-bottom:auto;padding-top:96px}.hrow .r{margin-left:0;width:100%}.cap span{text-align:left}}
+.acc{border-top:1px solid var(--ink);margin-bottom:90px}
+.pn{display:block;border-bottom:1px solid var(--line);transition:background .5s}
+.pn .hd{display:grid;grid-template-columns:44px 1fr auto 24px;gap:16px;align-items:baseline;padding:20px 0;cursor:pointer}
+.pn .no{font-size:11px;color:var(--mute)}
+.pn h2{font:400 28px/1 var(--serif);margin:0;letter-spacing:-.01em;transition:font-size .6s cubic-bezier(.2,.7,.2,1)}
+.pn .ct{font-size:12px;color:var(--mute)}
+.pn .ar{font-size:14px;color:var(--mute);transition:transform .5s}
+.pn .bd{display:grid;grid-template-rows:0fr;transition:grid-template-rows .7s cubic-bezier(.2,.7,.2,1)}
+.pn .bd>div{overflow:hidden}
+.pn .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:30px;padding:0 0 30px 60px}
+.pn .in p{margin:0;font-size:13px;color:#555;max-width:32ch}
+.pn .in .all{display:inline-block;margin-top:14px;font-size:13px;border-bottom:1px solid var(--ink)}
+.strip{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.strip::-webkit-scrollbar{display:none}
+.strip a{flex:none;width:150px;opacity:0;transform:translateY(16px);transition:opacity .5s,transform .6s cubic-bezier(.2,.7,.2,1)}
+.strip img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--soft);transition:transform .6s}
+.strip a:hover img{transform:scale(.96)}
+.strip span{display:block;font-size:12px;margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pn.on .bd{grid-template-rows:1fr}
+.pn.on h2{font-size:clamp(40px,4.6vw,68px);font-style:italic}
+.pn.on .ar{transform:rotate(90deg);color:var(--ink)}
+.pn.on .strip a{opacity:1;transform:none}
+.acc.has .pn:not(.on) h2{color:#bdbdbd}
+@media (max-width:760px){.pn .in{grid-template-columns:1fr;padding-left:0}.strip a{width:120px}.pn .hd{grid-template-columns:30px 1fr auto 18px}}
+
+/* category: a horizontal wall */
+.cv{min-height:100svh;display:flex;flex-direction:column;padding-top:100px}
+.ctop{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.ctop h1{font:400 clamp(56px,9vw,150px)/.85 var(--serif);letter-spacing:-.02em;margin:0}
+.ctop h1 i{color:var(--mute)}
+.ctop p{max-width:36ch;margin:0;font-size:13px;color:#555}
+.wall{display:flex;gap:clamp(18px,3vw,44px);overflow-x:auto;scroll-snap-type:x mandatory;padding:46px 3vw 30px;margin:0 -3vw;scrollbar-width:none;align-items:flex-end;flex:1}
+.wall::-webkit-scrollbar{display:none}
+.card{flex:none;scroll-snap-align:start;width:clamp(220px,26vw,380px)}
+.card:nth-child(even){width:clamp(190px,20vw,300px);margin-bottom:8vh}
+.card .im{overflow:hidden;background:var(--soft)}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.05)}
+.card h3{font:400 26px/1 var(--serif);margin:14px 0 4px;display:flex;gap:10px;align-items:baseline}
+.card h3 sup{font:400 10px var(--sans);color:var(--mute)}
+.wall:hover .card:not(:hover){opacity:.35}
+.card{transition:opacity .4s}
+.wnav{display:flex;gap:18px;align-items:center;padding-bottom:calc(26px + env(safe-area-inset-bottom,0px));font-size:13px}
+.wnav button{all:unset;cursor:pointer;color:var(--mute)}.wnav button:hover{color:var(--ink)}
+.wnav .s{margin-left:auto}
+@media (max-width:760px){.wall{flex-direction:column;overflow:visible;align-items:stretch;padding-inline:0;margin:0}.card,.card:nth-child(even){width:auto;margin:0}.card:nth-child(even){margin-left:22%}.card:nth-child(odd){margin-right:14%}.wnav button{display:none}}
+
+/* project */
+.pv{display:grid;grid-template-columns:minmax(0,30%) minmax(0,1fr);gap:4vw;padding-top:110px}
+.side{position:sticky;top:100px;align-self:start}
+.side .crumb{font-size:12px;color:var(--mute);margin-bottom:34px}
+.side .crumb a:hover{color:var(--ink)}
+.side h1{font:400 clamp(48px,5.6vw,92px)/.9 var(--serif);letter-spacing:-.02em;margin:0 0 14px}
+.side p{font-size:14px;max-width:40ch;margin:26px 0 18px;color:#333}
+.side dl{font-size:12px;margin:0 0 22px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px}
+.side dt{color:var(--mute)}.side dd{margin:0}
+.btn{display:inline-flex;gap:10px;font-size:13px;border-bottom:1px solid var(--ink);padding-bottom:3px}
+.btn:hover{font-style:italic}
+.flow{display:flex;flex-direction:column;gap:clamp(16px,2.4vw,34px);padding-bottom:60px}
+.flow figure{margin:0;cursor:zoom-in;background:var(--soft)}
+.flow figure:nth-of-type(3n+1){width:100%}
+.flow figure:nth-of-type(3n+2){width:62%;margin-left:auto}
+.flow figure:nth-of-type(3n){width:78%;margin-left:8%}
+.flow .row{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.flow .row figure{width:auto!important;margin:0!important}
+.flow .lab{font-size:12px;color:var(--mute);margin-top:20px}
+.br{border:1px solid var(--line);overflow:hidden;background:#fff}
+.bar{display:flex;gap:5px;align-items:center;padding:9px 12px;border-bottom:1px solid var(--line)}
+.bar i{width:7px;height:7px;border-radius:50%;background:#dcdcdc}
+.bar span{margin-left:10px;font-size:11px;color:var(--mute)}
+.vp{aspect-ratio:16/9;overflow:hidden;cursor:ns-resize}
+.film{width:100%;transition:transform 10s cubic-bezier(.45,0,.3,1)}
+.vp:hover .film,.vp.run .film{transform:translateY(calc(-100% + var(--vh,600px)))}
+.next{grid-column:1/-1;border-top:1px solid var(--line);padding:30px 0 calc(60px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:30px}
+.next .s{display:block;margin-bottom:6px}
+.next b{font:italic 400 clamp(44px,8vw,130px)/.9 var(--serif);letter-spacing:-.02em;transition:padding .5s}
+.next:hover b{padding-left:20px}
+.next img{width:90px;aspect-ratio:4/5;object-fit:cover;margin-left:auto}
+@media (max-width:820px){.pv{grid-template-columns:1fr;padding-top:90px}.side{position:static}.flow figure:nth-of-type(n){width:100%;margin:0}.flow .row{grid-template-columns:repeat(3,1fr)}}
+
+/* about */
+.ab{min-height:100svh;padding-top:110px;display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:5vw;align-items:start}
+.pt{position:sticky;top:110px;max-width:340px;order:2;justify-self:end;width:100%}
+.pt img{width:100%;aspect-ratio:3/4;object-fit:cover;filter:grayscale(1)}
+.pt .ph{position:relative;overflow:hidden}
+.pt .nmo{position:absolute;left:7%;bottom:6%;font:italic 400 clamp(44px,4.8vw,72px)/.84 var(--serif);color:#fff;mix-blend-mode:difference;pointer-events:none;white-space:nowrap;letter-spacing:-.02em}
+.pt .s{margin-top:10px}
+.ab h1{font:400 clamp(40px,5vw,84px)/.98 var(--serif);letter-spacing:-.02em;margin:0 0 40px;max-width:16ch}
+.ab h1 a{font-style:italic;border-bottom:1px solid #d8d8d8;transition:border-color .2s}
+.ab h1 a:hover{border-color:var(--ink)}
+.txt{columns:2 260px;column-gap:40px;font-size:14px;color:#333;max-width:760px}
+.txt p{margin:0 0 14px;break-inside:avoid}
+.ln{margin-top:44px;border-top:1px solid var(--line)}
+.ln div{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}
+.ln .s{padding-top:1px}
+.mail{margin-top:56px}
+.mail b{display:block;font:400 clamp(30px,4.4vw,70px)/1 var(--serif);word-break:break-word;margin:8px 0 14px}
+.mail .acts{display:flex;gap:22px;font-size:13px}
+.mail .acts button{all:unset;cursor:pointer;border-bottom:1px solid var(--ink)}
+.mail .acts a{border-bottom:1px solid var(--ink)}
+.foot{grid-column:1/-1;order:3;font-size:11px;color:var(--mute);padding:60px 0 calc(24px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media (max-width:820px){.ab{grid-template-columns:1fr;padding-top:90px}.pt{position:relative;top:0;max-width:260px;order:0;justify-self:start}.ln div{grid-template-columns:90px 1fr}}
+
+.peek{position:fixed;left:0;top:0;width:150px;aspect-ratio:4/5;pointer-events:none;z-index:25;opacity:0;transition:opacity .2s;object-fit:cover}
+.peek.on{opacity:1}
+@media (hover:none){.peek{display:none}}
+.lb{position:fixed;inset:0;background:#fff;z-index:50;display:none;align-items:center;justify-content:center;padding:max(30px,env(safe-area-inset-top,0px)) max(64px,env(safe-area-inset-right,0px)) max(44px,env(safe-area-inset-bottom,0px)) max(64px,env(safe-area-inset-left,0px));cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-height:88vh;max-width:100%;object-fit:contain}
+.lb button{all:unset;cursor:pointer;position:absolute;top:50%;transform:translateY(-50%);font:400 34px var(--serif);padding:16px;color:var(--mute)}
+.lb button:hover{color:var(--ink)}
+.lb .p{left:max(4px,env(safe-area-inset-left,0px))}.lb .q{right:max(4px,env(safe-area-inset-right,0px))}
+.lb .c{position:absolute;bottom:max(16px,env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);font-size:11px;color:var(--mute)}
+</style>
+
+<header class="px">
+  <a class="brand" href="#">Kimia Hamidian</a>
+  <nav><a href="#" data-nav="home"><span lang="de">Arbeiten</span><span lang="en">Work</span></a><a href="#ueber" data-nav="ueber"><span lang="de">Über mich</span><span lang="en">About</span></a><span class="lg"><button data-l="de">DE</button><button data-l="en">EN</button></span></nav>
+</header>
+<main id="app"></main>
+<img class="peek" id="peek" alt="">
+<div class="lb" id="lb"><button class="p" aria-label="zurück">←</button><img alt=""><button class="q" aria-label="weiter">→</button><span class="c"></span></div>
+
+<script>
+{
+const DATA={"oxblut": {"name": ["OXBLUT", "OXBLUT"], "year": ["2026", "2026"], "kind": ["Social Media · Editorial", "Social media · Editorial"], "text": ["Instagram-Kampagne für eine fiktive Berliner Modemarke, Herbst/Winter. Typografie wie auf einem Magazincover, eine Prüfstand-Serie mit technischen Angaben und ein Kontaktabzug mit Fettstift. Rot ist nur Akzent.", "Instagram campaign for a fictional Berlin fashion label, autumn/winter. Typography like a magazine cover, a test-bench series with technical notes and a contact sheet marked in grease pencil. Red is only an accent."], "roles": ["Konzept, Art Direction, Bildregie, Typografie, Layout, Texte", "Concept, art direction, image direction, typography, layout, copy"], "groups": [[["Beiträge, Plakate und Storys", "Posts, posters and stories"], ["a/oxblut_00.jpg", "b/oxblut_01.jpg", "c/oxblut_02.jpg", "a/oxblut_03.jpg", "b/oxblut_04.jpg", "c/oxblut_05.jpg", "a/oxblut_06.jpg", "b/oxblut_07.jpg", "c/oxblut_08.jpg", "a/oxblut_09.jpg", "b/oxblut_10.jpg", "c/oxblut_11.jpg", "a/oxblut_12.jpg", "b/oxblut_13.jpg", "c/oxblut_14.jpg", "a/oxblut_15.jpg"]]], "site": null, "cover": "b/oxblut_01.jpg"}, "kaje": {"name": ["KAJE 7", "KAJE 7"], "year": ["2026", "2026"], "kind": ["Social Media · Corporate Design", "Social media · Corporate design"], "text": ["Auftritt für ein fiktives Logistikunternehmen im Hamburger Hafen. Uhrzeiten, Containercodes nach ISO 6346, technische Maßlinien und Tiefgangsmarken werden zur Gestaltungssprache. Kobaltblau, Beton und Schwarz, Safrangelb als Signal.", "Identity for a fictional logistics company in the port of Hamburg. Timestamps, ISO 6346 container codes, technical dimension lines and draft marks become the visual language. Cobalt, concrete and black, with saffron yellow as a signal."], "roles": ["Konzept, Art Direction, Bildregie, Typografie, Layout, Texte", "Concept, art direction, image direction, typography, layout, copy"], "groups": [[["Beiträge, Plakate und Storys", "Posts, posters and stories"], ["b/kaje_00.jpg", "c/kaje_01.jpg", "a/kaje_02.jpg", "b/kaje_03.jpg", "c/kaje_04.jpg", "a/kaje_05.jpg", "b/kaje_06.jpg", "c/kaje_07.jpg", "a/kaje_08.jpg", "b/kaje_09.jpg", "c/kaje_10.jpg", "a/kaje_11.jpg", "b/kaje_12.jpg"]]], "site": null, "cover": "a/kaje_02.jpg"}, "blanke": {"name": ["Club Blanke", "Club Blanke"], "year": ["2026", "2026"], "kind": ["Social Media · Einladungen", "Social media · Invitations"], "text": ["Ein fiktiver Tennisclub im Stil der Sechziger: Kurse, Turnier, Clubcafé und eigene Kollektion. Pastellblau, Braun und kleine rosa Akzente, verspielte Ideen mit Netz, Ball und Schiedsrichterstuhl.", "A fictional tennis club in the spirit of the sixties: lessons, a tournament, a club café and its own collection. Pastel blue, brown and small pink accents, playful ideas with net, ball and umpire's chair."], "roles": ["Konzept, Art Direction, Bildregie, Layout, Texte", "Concept, art direction, image direction, layout, copy"], "groups": [[["Beiträge, Plakate und Storys", "Posts, posters and stories"], ["a/blanke_00.jpg", "b/blanke_01.jpg", "c/blanke_02.jpg", "a/blanke_03.jpg", "b/blanke_04.jpg", "c/blanke_05.jpg", "a/blanke_06.jpg", "b/blanke_07.jpg", "c/blanke_08.jpg", "a/blanke_09.jpg", "b/blanke_10.jpg", "c/blanke_11.jpg", "a/blanke_12.jpg", "b/blanke_13.jpg", "c/blanke_14.jpg", "a/blanke_15.jpg"]]], "site": null, "cover": "b/blanke_01.jpg"}, "krume": {"name": ["KRUME", "KRUME"], "year": ["2026", "2026"], "kind": ["Website · Social Media", "Website · Social media"], "text": ["Eine fiktive Sauerteigbäckerei in Dortmund mit der Haltung einer Pariser Maison. Die Website öffnet sich wie ein Schaufenster, ein Laib zerfällt in seine vier Zutaten, die Backstube erzählt die Nacht in sechs Schritten.", "A fictional sourdough bakery in Dortmund with the attitude of a Parisian maison. The website opens like a shop window, a loaf breaks apart into its four ingredients, and the bakehouse tells the night in six steps."], "roles": ["Konzept, Webdesign, Interaktionskonzept, Social Media; Umsetzung mit KI-Werkzeugen", "Concept, web design, interaction concept, social media; built with AI tools"], "groups": [[["Website", "Website"], ["a/web_krume_d_0.jpg", "c/web_krume_d_0.12.jpg", "a/web_krume_d_0.3.jpg", "b/web_krume_d_0.5.jpg", "c/web_krume_d_0.7.jpg"]], [["Website mobil", "Website, mobile"], ["c/web_krume_m_0.jpg", "b/web_krume_m_0.12.jpg", "c/web_krume_m_0.3.jpg", "a/web_krume_m_0.5.jpg", "b/web_krume_m_0.7.jpg"]], [["Social Media", "Social media"], ["c/krume_00.jpg", "a/krume_01.jpg", "b/krume_02.jpg", "c/krume_03.jpg", "a/krume_04.jpg", "b/krume_05.jpg", "c/krume_06.jpg", "a/krume_07.jpg", "b/krume_08.jpg", "c/krume_09.jpg", "a/krume_10.jpg", "b/krume_11.jpg"]]], "site": "sites/krume.html", "cover": "b/krume_02.jpg", "film": "b/film_krume.jpg"}, "werkstoff": {"name": ["WERKSTOFF", "WERKSTOFF"], "year": ["2026", "2026"], "kind": ["Website", "Website"], "text": ["Fiktive Möbelmarke aus Stahl und Altholz aus dem Ruhrgebiet. Beim Scrollen fallen Einzelteile herab und setzen sich zu Regal und Hocker zusammen. Eine Explosionszeichnung mit Stückliste erklärt jedes Möbel.", "Fictional furniture brand working with steel and reclaimed wood from the Ruhr. As you scroll, single parts drop in and assemble into shelf and stool. An exploded view with a parts list explains every piece."], "roles": ["Konzept, Webdesign, Interaktionskonzept; Umsetzung mit KI-Werkzeugen", "Concept, web design, interaction concept; built with AI tools"], "groups": [[["Website", "Website"], ["c/web_werk_d_0.jpg", "b/web_werk_d_0.12.jpg", "c/web_werk_d_0.3.jpg", "a/web_werk_d_0.5.jpg", "b/web_werk_d_0.7.jpg"]], [["Website mobil", "Website, mobile"], ["b/web_werk_m_0.jpg", "a/web_werk_m_0.12.jpg", "b/web_werk_m_0.3.jpg", "c/web_werk_m_0.5.jpg", "a/web_werk_m_0.7.jpg"]]], "site": "sites/werkstoff.html", "cover": "c/web_werk_d_0.jpg", "film": "a/film_werk.jpg"}, "puls": {"name": ["PULS", "PULS"], "year": ["2026", "2026"], "kind": ["Website", "Website"], "text": ["Fiktive Laufbekleidung aus einem Lauflabor in Dortmund. Das Logo hängt auf einem Tuch im Wind, der Laufschuh erscheint als Scan und wird erst unter der Hand scharf.", "Fictional running apparel from a running lab in Dortmund. The logo hangs on a cloth in the wind; the running shoe appears as a scan and only sharpens under your cursor."], "roles": ["Konzept, Webdesign, Interaktionskonzept; Umsetzung mit KI-Werkzeugen", "Concept, web design, interaction concept; built with AI tools"], "groups": [[["Website", "Website"], ["b/web_puls_d_0.jpg", "a/web_puls_d_0.12.jpg", "b/web_puls_d_0.3.jpg", "c/web_puls_d_0.5.jpg", "a/web_puls_d_0.7.jpg"]], [["Website mobil", "Website, mobile"], ["a/web_puls_m_0.jpg", "c/web_puls_m_0.12.jpg", "a/web_puls_m_0.3.jpg", "b/web_puls_m_0.5.jpg", "c/web_puls_m_0.7.jpg"]]], "site": "sites/puls.html", "cover": "b/web_puls_d_0.jpg", "film": "c/film_puls.jpg"}, "frequenz": {"name": ["FREQUENZ", "FREQUENZ"], "year": ["2026", "2026"], "kind": ["Plakat · Festival", "Poster · Festival"], "text": ["Freies Plakat für ein fiktives Festival für elektronische Musik. Ein Ohr aus feinen Linien, in dem der Klang als Spirale sichtbar wird; der Schriftzug sitzt wie eine Frequenzlinie quer darüber.", "Self-initiated poster for a fictional electronic music festival. An ear drawn in fine lines where sound becomes visible as a spiral; the wordmark runs across it like a frequency line."], "roles": ["Konzept, Bildidee, Typografie, Layout", "Concept, image idea, typography, layout"], "groups": [[["Plakat und Anwendung", "Poster and application"], ["c/pr_frequenz_p.jpg", "b/pr_frequenz_m.jpg"]]], "site": null, "cover": "c/pr_frequenz_p.jpg"}, "zwischen": {"name": ["Zwischen den Zeiten", "Zwischen den Zeiten"], "year": ["2026", "2026"], "kind": ["Plakat · Leporello · Ausstellung", "Poster · Leporello · Exhibition"], "text": ["Freies Projekt für eine fiktive Ausstellung über Porträtmalerei vom 17. Jahrhundert bis heute. Ein klassisches Gemälde wird von einem modernen Grotesk durchschnitten; das Leporello führt durch sechs Bilder aus vier Jahrhunderten.", "Self-initiated project for a fictional exhibition on portrait painting from the 17th century to today. A classical painting is cut through by a modern grotesque; the leporello leads through six paintings across four centuries."], "roles": ["Konzept, Typografie, Layout, Faltung", "Concept, typography, layout, folding"], "groups": [[["Plakat, Anwendung und Leporello", "Poster, application and leporello"], ["c/pr_zwischen_p.jpg", "b/pr_zwischen_m.jpg", "c/lp_zwischen.jpg"]]], "site": null, "cover": "c/pr_zwischen_p.jpg"}, "wem": {"name": ["Wem gehört die Stadt?", "Wem gehört die Stadt?"], "year": ["2026", "2026"], "kind": ["Plakatreihe · Podiumsdiskussion", "Poster series · Panel discussion"], "text": ["Plakatreihe für eine fiktive Podiumsdiskussion zur Wohnungsfrage in Dortmund. Eine isometrische Stadt aus Linien, Orange für die Frage, Blau für das Gebaute. Drei Varianten: Stadtraum, aufgeschnittenes Haus und Schrift als Gebäude.", "Poster series for a fictional panel discussion on housing in Dortmund. An isometric city drawn in line, orange for the question, blue for what is built. Three variants: city space, a house cut open, and lettering as architecture."], "roles": ["Konzept, Illustration, Typografie, Layout", "Concept, illustration, typography, layout"], "groups": [[["Plakate und Anwendung", "Posters and application"], ["b/pr_wem_p1.jpg", "c/pr_wem_p2.jpg", "a/pr_wem_p3.jpg", "a/pr_wem_m.jpg"]]], "site": null, "cover": "b/pr_wem_p1.jpg"}, "leporello": {"name": ["Zollverein · Pfand", "Zollverein · Pfand"], "year": ["2026", "2026"], "kind": ["Leporellos · Informationsdesign", "Leporellos · Information design"], "text": ["Zwei gefaltete Leporellos, in denen Information zur Form wird: die Geschichte der Zeche Zollverein als Zeitleiste von 1847 bis heute, und der Weg einer Pfandflasche in Zahlen, vom Einweg bis zum Mehrweg.", "Two folded leporellos where information becomes form: the history of the Zollverein colliery as a timeline from 1847 to today, and the journey of a deposit bottle in numbers, from single-use to reusable."], "roles": ["Recherche, Informationsdesign, Typografie, Layout", "Research, information design, typography, layout"], "groups": [[["Leporellos", "Leporellos"], ["b/lp_zollverein.jpg", "c/lp_pfand1.jpg", "a/lp_pfand2.jpg"]]], "site": null, "cover": "b/lp_zollverein.jpg"}, "summ": {"name": ["SUMM", "SUMM"], "year": ["2026", "2026"], "kind": ["Wearable · Prototyp · FH Dortmund", "Wearable · Prototype · FH Dortmund"], "text": ["Tragbares Objekt aus dem Studium Objekt- und Raumdesign. Vom Konzept über Skizzen und Formstudien bis zum Prototyp, den ich selbst gebaut habe.", "A wearable object from my Object and Spatial Design studies. From concept, sketches and form studies to a prototype I built myself."], "roles": ["Konzept, Formfindung, Modellbau, Prototyp", "Concept, form finding, model making, prototype"], "groups": [[["Prototyp", "Prototype"], ["b/obj_wear_w1.jpg", "c/obj_wear_w2.jpg", "a/obj_wear_w3.jpg", "b/obj_wear_w4.jpg", "c/obj_wear_w5.jpg", "a/obj_wear_w6.jpg", "b/obj_wear_w7.jpg", "c/obj_wear_w8.jpg"]]], "site": null, "cover": "b/obj_wear_w1.jpg"}, "spark": {"name": ["Timeless Spark", "Timeless Spark"], "year": ["Iran", "Iran"], "kind": ["Schmuckkampagne · Art Direction", "Jewelry campaign · Art direction"], "text": ["Schmuckfotografie, im Iran im Team umgesetzt. Warmes, weiches Licht, getrocknete Blumen, Spiegelungen.", "Jewelry photography, realised as a team in Iran. Warm, soft light, dried flowers, reflections."], "roles": ["Konzept und Art Direction: Kimia Hamidian · Fotografie: Atiyeh Khayam", "Concept and art direction: Kimia Hamidian · Photography: Atiyeh Khayam"], "groups": [[["Kampagne", "Campaign"], ["a/jw_j1.jpg", "c/jw_j2.jpg", "a/jw_j3.jpg", "b/jw_j4.jpg", "c/jw_j5.jpg", "a/jw_j6.jpg", "b/jw_j7.jpg", "c/jw_j8.jpg", "a/jw_j9.jpg", "b/jw_j10.jpg"]]], "site": null, "cover": "a/jw_j1.jpg"}, "ir_wl": {"name": ["White Lounge", "White Lounge"], "year": ["2019–2022", "2019–2022"], "kind": ["Restaurant · Identität", "Restaurant · Identity"], "text": ["Das Logo erinnert an das Gesicht einer Königin, als wäre die White Lounge ihr Schloss und die Gäste ihre Gäste.", "The logo recalls the face of a queen, as if White Lounge were her palace and the guests her guests."], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["b/iro_wl01.jpg", "c/iro_wl02.jpg", "a/iro_wl03.jpg", "b/iro_wl04.jpg", "c/iro_wl05.jpg", "a/iro_wl06.jpg", "b/iro_wl07.jpg", "c/iro_wl08.jpg"]]], "site": null, "cover": "c/iro_wl05.jpg"}, "ir_bq": {"name": ["Banquet", "Banquet"], "year": ["2019–2022", "2019–2022"], "kind": ["Lebensmittel · Verpackung", "Food · Packaging"], "text": ["Ein Baum für natürliche Zutaten, verbunden mit der Form einer Schale. Daraus entstanden Muster, Icons und eine Verpackungsreihe.", "A tree for natural ingredients, joined with the shape of a bowl. From it grew patterns, icons and a packaging range."], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["a/iro_bq01.jpg", "b/iro_bq02.jpg", "c/iro_bq03.jpg", "a/iro_bq04.jpg", "b/iro_bq05.jpg", "c/iro_bq06.jpg", "a/iro_bq07.jpg", "b/iro_bq08.jpg", "c/iro_bq09.jpg", "a/iro_bq10.jpg", "b/iro_bq11.jpg", "c/iro_bq12.jpg", "a/iro_bq13.jpg", "b/iro_bq14.jpg"]]], "site": null, "cover": "c/iro_bq09.jpg"}, "ir_al": {"name": ["Altin Medya Teb", "Altin Medya Teb"], "year": ["2019–2022", "2019–2022"], "kind": ["Pharma · Verpackung", "Pharma · Packaging"], "text": ["Wasser, Blatt, Mensch und Herz in einem Zeichen. Jedes Präparat hat eine eigene Farbe und ein eigenes Symbol.", "Water, leaf, human and heart in one mark. Every product has its own colour and its own symbol."], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["b/iro_al01.jpg", "c/iro_al02.jpg", "a/iro_al03.jpg", "b/iro_al04.jpg", "c/iro_al05.jpg", "a/iro_al06.jpg", "b/iro_al07.jpg", "c/iro_al08.jpg", "a/iro_al09.jpg"]]], "site": null, "cover": "c/iro_al05.jpg"}, "ir_bz": {"name": ["Bazaarnegar", "Bazaarnegar"], "year": ["2019–2022", "2019–2022"], "kind": ["Marktanalyse · Identität", "Market research · Identity"], "text": ["Zwei stilisierte Augen in Rot für Präzision und Marktbeobachtung.", "Two stylised eyes in red, standing for precision and watching the market."], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["c/iro_bz01.jpg", "a/iro_bz02.jpg", "b/iro_bz03.jpg", "c/iro_bz04.jpg", "a/iro_bz05.jpg", "b/iro_bz06.jpg", "c/iro_bz07.jpg", "a/iro_bz08.jpg"]]], "site": null, "cover": "a/iro_bz02.jpg"}, "ir_gl": {"name": ["Giallery", "Giallery"], "year": ["2019–2022", "2019–2022"], "kind": ["Blumenboutique · Identität", "Flower boutique · Identity"], "text": ["Minimalistische, farbenfrohe Blumenmotive als Zeichensystem für Etiketten, Verpackung und Geschenkpapier.", "Minimal, colourful flower motifs as a sign system for labels, packaging and wrapping paper."], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["b/iro_gl01.jpg", "c/iro_gl02.jpg", "a/iro_gl03.jpg", "b/iro_gl04.jpg", "c/iro_gl05.jpg", "a/iro_gl06.jpg", "b/iro_gl07.jpg", "c/iro_gl08.jpg"]]], "site": null, "cover": "c/iro_gl02.jpg"}, "ir_sg": {"name": ["Senso Garden", "Senso Garden"], "year": ["2019–2022", "2019–2022"], "kind": ["Restaurant · Identität", "Restaurant · Identity"], "text": ["Zweisprachige Wortmarke in lateinischer und persischer Schrift, ein Zeichen aus Bogen und Blatt, von der Speisekarte bis zur Lieferverpackung.", "Bilingual wordmark in Latin and Persian script, a mark of arch and leaf, from menu to delivery packaging."], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["c/iro_sg01.jpg", "a/iro_sg02.jpg", "b/iro_sg03.jpg", "c/iro_sg04.jpg", "a/iro_sg05.jpg", "b/iro_sg06.jpg"]]], "site": null, "cover": "c/iro_sg01.jpg"}, "ir_lc": {"name": ["Life Cafe", "Life Cafe"], "year": ["2019–2022", "2019–2022"], "kind": ["Café · Identität", "Café · Identity"], "text": ["Ein Zeichen aus den vier Elementen Wasser, Erde, Feuer und Luft, daraus ein Muster für Tischsets, Briefpapier und Etiketten.", "A mark built from the four elements water, earth, fire and air, turned into a pattern for placemats, stationery and labels."], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["c/iro_lc01.jpg", "a/iro_lc02.jpg", "b/iro_lc03.jpg", "c/iro_lc04.jpg"]]], "site": null, "cover": "b/iro_lc03.jpg"}, "ir_mb": {"name": ["Mobinnet", "Mobinnet"], "year": ["2019–2022", "2019–2022"], "kind": ["Telekommunikation · Ausstattung", "Telecom · Stationery"], "text": ["Konzept für die Geschäftsausstattung: Signalwellen als grüne Linien.", "Stationery concept: signal waves as green lines."], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["c/iro_mb01.jpg", "a/iro_mb02.jpg", "b/iro_mb03.jpg", "c/iro_mb04.jpg"]]], "site": null, "cover": "c/iro_mb01.jpg"}, "ir_af": {"name": ["Amin Ferdousi", "Amin Ferdousi"], "year": ["2019–2022", "2019–2022"], "kind": ["Architekturbüro · Ausstattung", "Architecture office · Stationery"], "text": ["", ""], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["b/iro_af01.jpg", "c/iro_af02.jpg", "a/iro_af03.jpg", "b/iro_af04.jpg", "c/iro_af05.jpg", "a/iro_af06.jpg"]]], "site": null, "cover": "b/iro_af04.jpg"}, "ir_ar": {"name": ["Archai", "Archai"], "year": ["2019–2022", "2019–2022"], "kind": ["Logo", "Logo"], "text": ["", ""], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["b/iro_ar01.jpg", "c/iro_ar02.jpg", "a/iro_ar03.jpg", "b/iro_ar04.jpg", "c/iro_ar05.jpg"]]], "site": null, "cover": "c/iro_ar02.jpg"}, "ir_im": {"name": ["iMark", "iMark"], "year": ["2019–2022", "2019–2022"], "kind": ["Logo", "Logo"], "text": ["", ""], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["a/iro_im01.jpg", "b/iro_im02.jpg", "c/iro_im03.jpg", "a/iro_im04.jpg", "b/iro_im05.jpg"]]], "site": null, "cover": "b/iro_im02.jpg"}, "ir_sh": {"name": ["Shervin", "Shervin"], "year": ["2019–2022", "2019–2022"], "kind": ["Logo", "Logo"], "text": ["", ""], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["c/iro_sh01.jpg", "a/iro_sh02.jpg", "b/iro_sh03.jpg", "c/iro_sh04.jpg", "a/iro_sh05.jpg"]]], "site": null, "cover": "c/iro_sh01.jpg"}, "ir_pa": {"name": ["Parnak", "Parnak"], "year": ["2019–2022", "2019–2022"], "kind": ["Architekturstudio · Logo", "Architecture studio · Logo"], "text": ["", ""], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["a/iro_pa01.jpg", "b/iro_pa02.jpg", "c/iro_pa03.jpg", "a/iro_pa04.jpg", "b/iro_pa05.jpg"]]], "site": null, "cover": "b/iro_pa02.jpg"}, "ir_lg": {"name": ["OMET · Berenj", "OMET · Berenj"], "year": ["2019–2022", "2019–2022"], "kind": ["Logos", "Logos"], "text": ["", ""], "roles": ["Markenidentität", "Brand identity"], "groups": [[["Arbeiten", "Work"], ["a/iro_lg01.jpg", "b/iro_lg02.jpg"]]], "site": null, "cover": "a/iro_lg01.jpg"}, "skizzen": {"name": ["Schmuckentwürfe", "Jewelry designs"], "year": ["seit 2019", "since 2019"], "kind": ["Schmuck · Uhren · Skizzen", "Jewelry · Watches · Sketches"], "text": ["Digitale Skizzen für Schmuck und Uhren, gezeichnet auf dem iPad. Jede Reihe beginnt mit einer Geschichte: der Schwan aus „Schwanensee“, das Pferd des persischen Regengottes Tishtrya, die Form eines Tropfens.", "Digital sketches for jewelry and watches, drawn on the iPad. Every series starts with a story: the swan from Swan Lake, the horse of the Persian rain god Tishtrya, the shape of a drop."], "roles": ["Entwurf, Zeichnung", "Design, drawing"], "groups": [[["Skizzen", "Sketches"], ["a/sk_s1.jpg", "b/sk_s2.jpg", "a/sk_s4.jpg", "b/sk_s5.jpg", "c/sk_s3.jpg"]]], "site": null, "cover": "b/sk_s2.jpg"}};
+const CATS=[{"id": "marken", "name": ["Marken & Web", "Brands & web"], "intro": ["Sechs fiktive Marken, frei entwickelt 2026: Instagram-Auftritte und Websites, die man wirklich öffnen kann.", "Six fictional brands, self-initiated in 2026: Instagram presences and websites you can actually open."], "items": ["oxblut", "kaje", "blanke", "krume", "werkstoff", "puls"]}, {"id": "plakat", "name": ["Plakat & Print", "Poster & print"], "intro": ["Freie Plakate für Kultur und Stadt und gefaltete Leporellos, in denen Information zur Form wird.", "Self-initiated posters for culture and the city, and folded leporellos where information becomes form."], "items": ["frequenz", "zwischen", "wem", "leporello"]}, {"id": "studium", "name": ["Studium", "Studies"], "intro": ["Objekt- und Raumdesign (B.A.) an der Fachhochschule Dortmund, seit Oktober 2025.", "Object and Spatial Design (B.A.) at Fachhochschule Dortmund, since October 2025."], "items": ["summ"]}, {"id": "schmuck", "name": ["Schmuck & Skizzen", "Jewelry & sketches"], "intro": ["Schmuck- und Uhrenentwürfe seit 2019 und eine Schmuckkampagne in Art Direction.", "Jewelry and watch designs since 2019, and a jewelry campaign I art-directed."], "items": ["skizzen", "spark"]}, {"id": "iran", "name": ["Branding Iran", "Branding Iran"], "intro": ["Markenidentitäten, Verpackungen und Ausstattungen für echte Kunden, freiberuflich und teils im Team, etwa 2019 bis 2022.", "Brand identities, packaging and stationery for real clients, freelance and partly in teams, roughly 2019 to 2022."], "items": ["ir_wl", "ir_bq", "ir_al", "ir_bz", "ir_gl", "ir_sg", "ir_lc", "ir_mb", "ir_af", "ir_ar", "ir_im", "ir_sh", "ir_pa", "ir_lg"]}];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const app=$('#app'),H=document.documentElement;
+const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let lang='de';try{lang=localStorage.getItem('kh-lang')==='en'?'en':'de'}catch(x){}
+const t=v=>Array.isArray(v)?v[lang==='en'?1:0]:v;
+const L=(de,en)=>lang==='en'?en:de;
+const slug=k=>k.replace(/_/g,'-'),key=s=>s.replace(/-/g,'_');
+const catOf=k=>CATS.find(c=>c.items.includes(k));
+const SIZE={marken:1,plakat:.95,studium:.9,schmuck:.85,iran:.62};
+
+// fixed, hand-feeling scatter: a 9 x 4 grid, a few cells left empty, small jitter
+function rnd(i){const x=Math.sin(i*99.13+7.7)*43758.5453;return x-Math.floor(x)}
+const ALL=[];CATS.forEach(c=>c.items.forEach(k=>ALL.push([k,c.id])));
+const order=ALL.map((a,i)=>[a,rnd(i+3)]).sort((a,b)=>a[1]-b[1]).map(a=>a[0]);
+const COLS=9,ROWS=4,skip=new Set([4,12,22,31,13,27,9,35,19,1].slice(0,COLS*ROWS-order.length));
+const cells=[];for(let i=0;i<COLS*ROWS;i++)if(!skip.has(i))cells.push(i);
+
+function home(){
+  const cols=CATS.map((c,i)=>`<div class="pn" data-p="${c.id}"><a class="hd" href="#${c.id}"><span class="no">0${i+1}</span><h2>${e(t(c.name))}</h2><span class="ct">${c.items.length} ${L(c.items.length>1?'Projekte':'Projekt',c.items.length>1?'projects':'project')}</span><span class="ar">→</span></a>
+    <div class="bd"><div><div class="in"><div><p>${e(t(c.intro))}</p><a class="all" href="#${c.id}">${L('Alle ansehen','View all')} →</a></div>
+    <div class="strip">${c.items.map((k,j)=>`<a href="#${slug(k)}" style="transition-delay:${(j*.05).toFixed(2)}s"><img src="${DATA[k].cover}" alt="${e(t(DATA[k].name))}" loading="lazy"><span>${e(t(DATA[k].name))}</span></a>`).join('')}</div></div></div></div></div>`).join('');
+  return `<div class="view px"><section class="hero">
+   <p class="lead">${L('Marken, Plakate und Websites. <i>Objekte und Schmuck.</i> Dortmund.','Brands, posters and websites. <i>Objects and jewelry.</i> Dortmund.')}</p>
+   <div class="nmw" id="nmw"><h1 class="nm a" aria-label="Kimia Hamidian">Kimia<br>Hamidian</h1><div class="nm b" aria-hidden="true">Kimia<br>Hamidian</div></div>
+   <div class="hrow">${CATS.map(c=>`<a href="#${c.id}" data-hc="${c.id}">${e(t(c.name))}<sup>${c.items.length}</sup></a>`).join('')}
+    <span class="r"><i></i>${L('Offen für Werkstudentenstellen in NRW','Open to working-student roles in NRW')}</span></div>
+  </section>
+  <section class="idx" id="index"><div class="cap"><b>${L('Arbeiten','Work')}</b><span>${L('Neueste Arbeiten zuerst. Zeiger auf einen Bereich öffnet ihn.','Newest work first. Hover a section to open it.')}</span></div>
+   <div class="acc" id="acc">${cols}</div></section></div>`}
+
+function cat(c){
+  return `<div class="view px cv"><div class="ctop"><h1>${e(t(c.name))}</h1><p>${e(t(c.intro))}</p></div>
+  <div class="wall" id="wall">${c.items.map((k,i)=>{const d=DATA[k];return `<a class="card" href="#${slug(k)}"><div class="im"><img src="${d.cover}" alt="${e(t(d.name))}" loading="lazy"></div><h3>${e(t(d.name))}<sup>${String(i+1).padStart(2,'0')}</sup></h3><div class="s">${e(t(d.kind))}</div></a>`}).join('')}</div>
+  <div class="wnav"><a href="#" class="s" style="margin:0">← ${L('Alle Arbeiten','All work')}</a><button data-w="-1">←</button><button data-w="1">→</button><span class="s">${c.items.length} ${L(c.items.length>1?'Projekte':'Projekt',c.items.length>1?'projects':'project')}</span></div></div>`}
+
+function proj(k){
+  const d=DATA[k],c=catOf(k),i=c.items.indexOf(k),nk=c.items[(i+1)%c.items.length],n=DATA[nk];
+  let f='';
+  if(d.film)f+=`<div class="br"><div class="bar"><i></i><i></i><i></i><span>${L('Zeiger auf das Bild – die Seite scrollt','Hover the image – the page scrolls')}</span></div><div class="vp"><img class="film" src="${d.film}" alt=""></div></div>`;
+  d.groups.forEach(([gn,imgs])=>{const mob=/_m_/.test(imgs[0]);
+    if(d.groups.length>1)f+=`<div class="lab">${e(t(gn))}</div>`;
+    f+=mob?`<div class="row">${imgs.map(s=>`<figure><img src="${s}" alt="" loading="lazy"></figure>`).join('')}</div>`:imgs.map(s=>`<figure><img src="${s}" alt="${e(t(d.name))}" loading="lazy"></figure>`).join('')});
+  return `<div class="view px pv"><aside class="side"><div class="crumb"><a href="#">${L('Arbeiten','Work')}</a> / <a href="#${c.id}">${e(t(c.name))}</a></div>
+   <h1>${e(t(d.name))}</h1><div class="s">${e(t(d.kind))} · ${e(t(d.year))}</div>
+   ${t(d.text)?`<p>${e(t(d.text))}</p>`:'<p></p>'}<dl><dt>${L('Leistung','Role')}</dt><dd>${e(t(d.roles))}</dd></dl>
+   ${d.site?`<a class="btn" href="${d.site}" target="_blank" rel="noopener">${L('Website öffnen','Open website')} ↗</a>`:''}</aside>
+   <div class="flow">${f}</div>
+   ${c.items.length>1?`<a class="next" href="#${slug(nk)}"><div><span class="s">${L('Nächstes','Next')} — ${e(t(c.name))}</span><b>${e(t(n.name))}</b></div><img src="${n.cover}" alt=""></a>`:`<a class="next" href="#"><div><span class="s">${L('Zurück','Back')}</span><b>${L('Alle Arbeiten','All work')}</b></div></a>`}</div>`}
+
+function about(){
+  const w=(id,de,en)=>`<a href="#${id}" data-c="${id}">${L(de,en)}</a>`;
+  return `<div class="view px ab"><div class="pt"><div class="ph"><img src="a/me.jpg" alt="Kimia Hamidian"><div class="nmo">Kimia<br>Hamidian</div></div><div class="s">Dortmund</div></div>
+  <div><h1>${L(`Ich gestalte ${w('marken','Marken','')}, ${w('plakat','Plakate','')} und Websites und entwerfe ${w('studium','Objekte','')} und ${w('schmuck','Schmuck','')}.`,`I design ${w('marken','','brands')}, ${w('plakat','','posters')} and websites, and create ${w('studium','','objects')} and ${w('schmuck','','jewelry')}.`)}</h1>
+  <div class="txt">
+   <p>${L('Ich bin mit Kunst aufgewachsen und habe nie damit aufgehört. Schon als Jugendliche habe ich eine Kunstfachschule besucht und meinen Abschluss mit Schwerpunkt Grafikdesign gemacht. Danach habe ich im Iran Grafikdesign studiert und freiberuflich Markenidentitäten, Verpackungen und Drucksachen gestaltet.','I grew up with art and never stopped. As a teenager I attended an art school and graduated with a focus on graphic design. I then studied graphic design in Iran and worked freelance on brand identities, packaging and print.')}</p>
+   <p>${L('In Deutschland habe ich neu angefangen und studiere heute Objekt- und Raumdesign an der Fachhochschule Dortmund. Neue Werkzeuge sehe ich als Chance: Für die fiktiven Marken entstehen Bildwelten mit KI nach meinen Briefings, Websites setze ich mit KI-Werkzeugen um. Die Ideen bleiben meine.','In Germany I started over and now study Object and Spatial Design at Fachhochschule Dortmund. I see new tools as a chance: for the fictional brands, imagery is generated with AI from my briefs, and I build websites with AI tools. The ideas stay mine.')}</p>
+  </div>
+  <div class="ln">
+   <div><span class="s">${L('Studium','Studies')}</span><span>${L('Objekt- und Raumdesign (B.A.), FH Dortmund, seit 10/2025','Object and Spatial Design (B.A.), FH Dortmund, since 10/2025')}</span></div>
+   <div><span class="s">${L('Werkzeuge','Tools')}</span><span>Photoshop / Illustrator / InDesign / CorelDRAW / Figma / Canva / Blender / Matrix / Bambu Studio</span></div>
+   <div><span class="s">${L('Sprachen','Languages')}</span><span>${L('Deutsch C1 (telc) / Persisch, Muttersprache / Englisch','German C1 (telc) / Persian, native / English')}</span></div>
+   <div><span class="s">${L('Offen für','Open to')}</span><span>${L('Werkstudentenstellen in Grafik-, Kommunikations- und Webdesign im Raum Dortmund und Düsseldorf. Verfügbar ab sofort, der Starttermin richtet sich gern nach Ihnen.','Working-student roles in graphic, communication and web design around Dortmund and Düsseldorf. Available now; the start date can fit your plans.')}</span></div>
+  </div>
+  <div class="mail"><span class="s">${L('Kontakt','Contact')}</span><b id="mail">kimiahamidian@gmail.com</b>
+   <div class="acts"><button data-copy="kimiahamidian@gmail.com">${L('E-Mail kopieren','Copy e-mail')}</button><a href="https://www.linkedin.com/in/kimia-hamidian-6a2218218" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
+  </div>
+  <div class="foot"><span>© 2026 Kimia Hamidian</span><span>${L('Die Marken unter „Marken & Web“ und „Plakat & Print“ sind fiktiv und frei entstanden.','The brands under “Brands & web” and “Poster & print” are fictional and self-initiated.')}</span></div></div>`}
+
+function render(){
+  const h=decodeURIComponent(location.hash.slice(1));let html,nav='home';
+  const c=CATS.find(x=>x.id===h);
+  if(h==='ueber'||h==='kontakt'){html=about();nav='ueber'}
+  else if(c)html=cat(c);
+  else if(DATA[key(h)]&&catOf(key(h)))html=proj(key(h));
+  else html=home();
+  app.innerHTML=html;
+  $$('header nav a').forEach(a=>a.classList.toggle('on',a.dataset.nav===nav));
+  scrollTo(0,0);bind();
+}
+function setLang(l){lang=l;H.lang=l;$$('.lg button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));try{localStorage.setItem('kh-lang',l)}catch(x){}}
+$$('.lg button').forEach(b=>b.onclick=()=>{const y=scrollY;setLang(b.dataset.l);render();scrollTo(0,y)});
+
+const pk=$('#peek');let mx=innerWidth/2,my=innerHeight/2;
+addEventListener('mousemove',ev=>{mx=ev.clientX;my=ev.clientY;pk.style.transform=`translate(${Math.min(mx+24,innerWidth-170)}px,${Math.max(70,my-200)}px)`;},{passive:true});
+
+let cyc=null,cycs=[];
+function fitName(){const w=$('#nmw');if(!w)return;const els=w.querySelectorAll('.nm');els.forEach(el=>el.style.fontSize='200px');const a=els[0];const ratio=w.clientWidth/a.scrollWidth;els.forEach(el=>el.style.fontSize=Math.min(200*ratio*.995,innerHeight*.36)+'px')}
+addEventListener('resize',fitName);document.fonts&&document.fonts.ready.then(fitName);
+function bind(){
+  pk.classList.remove('on');clearInterval(cyc);cycs.forEach(f=>f());cycs=[];
+    const nmw=$('#nmw');
+  if(nmw){fitName();const A=nmw.querySelector('.a'),B=nmw.querySelector('.b');let top=false,list=[],j=0;
+    const BEST=['oxblut','zwischen','blanke','wem','kaje','frequenz','krume','spark','summ','ir_wl'].map(k=>DATA[k].cover);
+    const put=src=>{const el=top?A:B;el.style.backgroundImage=`url("${src}")`;B.classList.toggle('on',!top);top=!top};
+    const run=l=>{list=l;j=0;clearInterval(cyc);put(list[0]);cyc=setInterval(()=>{j=(j+1)%list.length;put(list[j])},l===BEST?2600:1100)};
+    A.style.backgroundImage=`url("${BEST[0]}")`;top=false;list=BEST;j=0;clearInterval(cyc);cyc=setInterval(()=>{j=(j+1)%list.length;put(list[j])},2600);
+    nmw.addEventListener('mousemove',ev=>{const r=nmw.getBoundingClientRect(),x=50+((ev.clientX-r.left)/r.width-.5)*30,y=50+((ev.clientY-r.top)/r.height-.5)*30;[A,B].forEach(el=>el.style.backgroundPosition=`${x}% ${y}%`)});
+    $$('.hrow [data-hc]').forEach(a=>{const c=CATS.find(x=>x.id===a.dataset.hc);a.addEventListener('mouseenter',()=>run(c.items.map(k=>DATA[k].cover)));a.addEventListener('mouseleave',()=>run(BEST))});
+  }
+  const acc=$('#acc');
+  if(acc){const pns=$$('.pn');const act=p=>{pns.forEach(x=>x.classList.toggle('on',x===p));acc.classList.toggle('has',!!p)};
+    if(matchMedia('(hover:hover)').matches){pns.forEach(p=>p.addEventListener('mouseenter',()=>act(p)));acc.addEventListener('mouseleave',()=>act(null))}
+    else{const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)act(en.target)}),{rootMargin:'-45% 0px -45% 0px'});pns.forEach(p=>io.observe(p));cycs.push(()=>io.disconnect())}}
+  $$('.ab h1 a[data-c]').forEach(a=>{const c=CATS.find(x=>x.id===a.dataset.c);let j=0,tm;
+    a.addEventListener('mouseenter',()=>{const l=c.items.map(k=>DATA[k].cover);pk.src=l[0];pk.classList.add('on');tm=setInterval(()=>{j=(j+1)%l.length;pk.src=l[j]},600)});
+    a.addEventListener('mouseleave',()=>{pk.classList.remove('on');clearInterval(tm)})});
+  const wall=$('#wall');$$('[data-w]').forEach(b=>b.onclick=()=>wall.scrollBy({left:+b.dataset.w*wall.clientWidth*.6,behavior:'smooth'}));
+  $$('.film').forEach(f=>{const s=()=>f.style.setProperty('--vh',f.parentElement.clientHeight+'px');f.complete?s():f.onload=s});
+  $$('.vp').forEach(v=>v.addEventListener('touchstart',()=>v.classList.toggle('run'),{passive:true}));
+  $$('[data-copy]').forEach(b=>b.onclick=()=>{const done=()=>{const o=b.textContent;b.textContent='✓';setTimeout(()=>b.textContent=o,1400)};
+    const sel=()=>{const r=document.createRange();r.selectNodeContents($('#mail'));getSelection().removeAllRanges();getSelection().addRange(r)};
+    try{navigator.clipboard.writeText(b.dataset.copy).then(done,sel)}catch(x){sel()}});
+}
+const lb=$('#lb'),li=lb.querySelector('img'),lc=lb.querySelector('.c');let LS=[],I=0;
+const show=()=>{li.src=LS[I];lc.textContent=(I+1)+' / '+LS.length};
+document.addEventListener('click',ev=>{const f=ev.target.closest('.flow figure');if(!f)return;const all=$$('.flow figure img');LS=all.map(x=>x.getAttribute('src'));I=all.indexOf(f.querySelector('img'));show();lb.classList.add('on')});
+lb.onclick=ev=>{if(ev.target.classList.contains('p')){I=(I-1+LS.length)%LS.length;show()}else if(ev.target.classList.contains('q')){I=(I+1)%LS.length;show()}else lb.classList.remove('on')};
+addEventListener('keydown',ev=>{if(lb.classList.contains('on')){if(ev.key==='Escape')lb.classList.remove('on');if(ev.key==='ArrowRight'){I=(I+1)%LS.length;show()}if(ev.key==='ArrowLeft'){I=(I-1+LS.length)%LS.length;show()}return}
+  const w=$('#wall');if(w&&(ev.key==='ArrowRight'||ev.key==='ArrowLeft'))w.scrollBy({left:(ev.key==='ArrowRight'?1:-1)*w.clientWidth*.6,behavior:'smooth'})});
+addEventListener('hashchange',render);
+setLang(lang);render();
+}
+</script>
