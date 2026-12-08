@@ -290,7 +290,7 @@ function bind(){
   const acc=$('#acc');
   if(acc){const pns=$$('.pn');const act=p=>{pns.forEach(x=>x.classList.toggle('on',x===p));acc.classList.toggle('has',!!p)};
     if(matchMedia('(hover:hover)').matches){pns.forEach(p=>p.addEventListener('mouseenter',()=>act(p)));acc.addEventListener('mouseleave',()=>act(null))}
-    else{const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)act(en.target)}),{rootMargin:'-45% 0px -45% 0px'});pns.forEach(p=>io.observe(p));cycs.push(()=>io.disconnect())}}
+    else{pns.forEach(p=>p.querySelector('.hd').addEventListener('click',ev=>{if(!p.classList.contains('on')){ev.preventDefault();act(p)}}));act(pns[0])}}
   $$('.ab h1 a[data-c]').forEach(a=>{const c=CATS.find(x=>x.id===a.dataset.c);let j=0,tm;
     a.addEventListener('mouseenter',()=>{const l=c.items.map(k=>DATA[k].cover);pk.src=l[0];pk.classList.add('on');tm=setInterval(()=>{j=(j+1)%l.length;pk.src=l[j]},600)});
     a.addEventListener('mouseleave',()=>{pk.classList.remove('on');clearInterval(tm)})});
